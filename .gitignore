@@ -77,4 +77,4 @@ dist/
 # Coverage
 # =========================
 .coverage
-htmlcov/
+htmlcov/d
